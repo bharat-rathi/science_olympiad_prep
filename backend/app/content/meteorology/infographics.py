@@ -545,3 +545,6 @@ INFOGRAPHICS: dict[str, tuple[str, Callable[[], str]]] = {
 from app.content.meteorology.infographics_unit2 import INFOGRAPHICS_UNIT2  # noqa: E402
 
 INFOGRAPHICS.update(INFOGRAPHICS_UNIT2)
+from app.content.meteorology.infographics_unit3 import INFOGRAPHICS_UNIT3  # noqa: E402
+
+INFOGRAPHICS.update(INFOGRAPHICS_UNIT3)
