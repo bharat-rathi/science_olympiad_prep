@@ -13,6 +13,7 @@ from app.content.meteorology.lessons_unit1 import UNIT1
 from app.content.meteorology.lessons_unit2 import UNIT2
 from app.content.meteorology.lessons_unit3 import UNIT3
 from app.content.meteorology.lessons_unit4 import UNIT4
+from app.content.meteorology.lessons_unit5 import UNIT5
 
 UNITS = [
     {
@@ -38,7 +39,7 @@ UNITS = [
     {
         "number": 5,
         "title": "Tropical, Winter & Long-Lived Weather",
-        "summary": "Hurricanes, blizzards, nor'easters, lake-effect snow and ice storms, droughts and heat waves.",
+        "summary": "Hurricane formation, structure and surge, then blizzards, nor'easters, lake-effect snow and ice storms, droughts, heat waves and fire weather.",
     },
     {
         "number": 6,
@@ -47,7 +48,7 @@ UNITS = [
     },
 ]
 
-CHAPTERS = UNIT1 + UNIT2 + UNIT3 + UNIT4
+CHAPTERS = UNIT1 + UNIT2 + UNIT3 + UNIT4 + UNIT5
 
 INTRO = (
     "Welcome to Meteorology! The 2027 topic is Severe Weather & Storms, and at least half of every test is built on "
