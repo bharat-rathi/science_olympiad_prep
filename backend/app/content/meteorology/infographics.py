@@ -548,3 +548,6 @@ INFOGRAPHICS.update(INFOGRAPHICS_UNIT2)
 from app.content.meteorology.infographics_unit3 import INFOGRAPHICS_UNIT3  # noqa: E402
 
 INFOGRAPHICS.update(INFOGRAPHICS_UNIT3)
+from app.content.meteorology.infographics_unit4 import INFOGRAPHICS_UNIT4  # noqa: E402
+
+INFOGRAPHICS.update(INFOGRAPHICS_UNIT4)
