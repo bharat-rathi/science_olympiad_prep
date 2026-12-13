@@ -10,7 +10,6 @@ from collections.abc import Callable
 
 from app.content.meteorology.svg import (
     BLUE,
-    CLOUD,
     COLD,
     GOLD,
     GREEN,
