@@ -45,6 +45,10 @@ sciolympiad-coach/
 │   │   ├── content/deterministic.py  Publishes all deterministic (sourced) content as-is to
 │   │   │                      every student: official events' rules + source notes and
 │   │   │                      sourced chapters; AI generation is an optional coach layer
+│   │   ├── content/lesson_seed.py  Shared seed for events with a full study plan (the one-time
+│   │   │                      wipe + per-chapter sync); Solar System and Meteorology each supply a LessonPack
+│   │   ├── content/meteorology/  Deterministic Meteorology study plan (no LLM), same shape as Solar
+│   │   │                      System: lessons_unit*.py, infographics.py, plan.py, seed.py (in progress)
 │   │   ├── content/solar_system/  Deterministic Solar System learning chapters (no LLM):
 │   │   │                      23 de-duplicated chapters with approved flashcards, stories
 │   │   │                      and SVG infographics, seeded on startup from the 2027
