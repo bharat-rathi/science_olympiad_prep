@@ -10,6 +10,7 @@ have no chapters yet are left out of it.
 """
 
 from app.content.meteorology.lessons_unit1 import UNIT1
+from app.content.meteorology.lessons_unit2 import UNIT2
 
 UNITS = [
     {
@@ -44,7 +45,7 @@ UNITS = [
     },
 ]
 
-CHAPTERS = UNIT1
+CHAPTERS = UNIT1 + UNIT2
 
 INTRO = (
     "Welcome to Meteorology! The 2027 topic is Severe Weather & Storms, and at least half of every test is built on "

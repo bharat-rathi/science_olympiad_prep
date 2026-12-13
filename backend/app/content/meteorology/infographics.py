@@ -539,3 +539,9 @@ INFOGRAPHICS: dict[str, tuple[str, Callable[[], str]]] = {
     "lapse_rates": ("Lapse rates and a lifted parcel: LCL, LFC, CIN and CAPE.", lapse_rates),
     "stuve_diagram": ("How to read a Stuve diagram: the five line families and a lifted parcel.", stuve_diagram),
 }
+
+
+# Unit 2 (Observing & Forecasting) infographics live in their own module.
+from app.content.meteorology.infographics_unit2 import INFOGRAPHICS_UNIT2  # noqa: E402
+
+INFOGRAPHICS.update(INFOGRAPHICS_UNIT2)
