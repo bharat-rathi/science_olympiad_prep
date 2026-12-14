@@ -257,7 +257,7 @@ UNIT4 = [
                     "(about 6 miles); stay until 30 minutes after the last thunder. Safe: an enclosed building or a "
                     "hard-topped metal vehicle (the metal shell, not the tires, protects you). A person who has been struck "
                     "carries no charge. The U.S. averages about 20 lightning deaths a year (over 300 in the 1940s); odds of "
-                    "a strike are about 1 in 1.2 million a year, 1 in 15,300 in a lifetime. Humans start about 85 percent of "
+                    "a strike (NWS, 2009-2018 data) are about 1 in 1.2 million a year, 1 in 15,300 in a lifetime. Humans start about 85 percent of "
                     "U.S. wildfires."
                 ),
             },
