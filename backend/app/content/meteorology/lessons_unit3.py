@@ -490,7 +490,7 @@ UNIT3 = [
                     "steeper thermocline and a stronger Walker circulation.\n\n"
                     "NOAA uses the Nino 3.4 region: an anomaly of +0.5 C or more (El Nino) or -0.5 C or less (La Nina). An "
                     "EPISODE needs the three-month running mean, the Oceanic Nino Index (ONI), to meet the threshold for "
-                    "at least five consecutive overlapping seasons. Events recur every 2 to 7 years; El Nino lasts 9 to 12 "
+                    "at least five consecutive overlapping seasons. (Since February 2026 NOAA's official index is the Relative ONI, RONI, which subtracts the tropics-wide warming trend; the older ONI is still published and used on most tests.) Events recur every 2 to 7 years; El Nino lasts 9 to 12 "
                     "months, La Nina often 1 to 3 years.\n\n"
                     "EFFECTS (tendencies only): El Nino: stronger subtropical jet, wetter southern U.S., milder north, fewer "
                     "Atlantic hurricanes (more shear), more Pacific hurricanes. La Nina: drier South and Southwest, wetter "
@@ -505,10 +505,10 @@ UNIT3 = [
                 "heading": "Atmospheric rivers",
                 "body": (
                     "An ATMOSPHERIC RIVER (AR) is a long, narrow corridor of strong water-vapor transport in the lower "
-                    "troposphere, about 400 to 600 km wide and over 1,600 km long. ARs carry about 90 percent of the vapor "
+                    "troposphere, about 400 to 600 km wide and typically 2,000 km or more long. ARs carry about 90 percent of the vapor "
                     "moving poleward in the middle latitudes, usually along the warm side of a cyclone's cold front, mostly "
-                    "in the lowest 1 to 3 km. An average AR carries about as much water as the Mississippi River at its "
-                    "mouth; the strongest carry up to about 15 times as much.\n\n"
+                    "in the lowest 1 to 3 km. An average AR carries about as much water vapor as the Mississippi River at its "
+                    "mouth; strong ARs carry roughly 7.5 to 15 times as much.\n\n"
                     "The PINEAPPLE EXPRESS draws tropical moisture from near Hawaii to the U.S. West Coast. When an AR hits "
                     "the coastal ranges, orographic lift makes extreme rain and snow. ARs supply roughly 30 to 50 percent of "
                     "the West Coast's yearly precipitation and refill its snowpack, but a slow or stalled one causes floods "
