@@ -296,7 +296,7 @@ UNIT1 = [
                     "altimeter is an aneroid barometer marked in feet.\n\n"
                     "STANDARD SEA-LEVEL PRESSURE: 1013.25 hPa = 1013.25 mb = 29.92 inHg = 760 mmHg = 101.325 kPa = 14.7 psi = "
                     "1 atm. (1 hPa equals 1 mb exactly; 1 inHg = 33.86 hPa; 1 mmHg = 1.333 hPa.) Normal sea-level values run "
-                    "980 to 1040 hPa. Deep lows and hurricanes drop below 960; the strongest hurricanes approach 880-900.\n\n"
+                    "980 to 1040 hPa. Deep lows and hurricanes drop below 960; the strongest hurricanes fall below 900 (the record is about 870).\n\n"
                     "PRESSURE AND HEIGHT: pressure drops by about HALF every 5.5 km. So the 500 hPa level is near 5.5 km, "
                     "and the top of Mount Everest (8.85 km) has about a third of sea-level pressure, around 330 hPa. Near "
                     "the ground, pressure drops about 1 hPa per 8 m.\n\n"
