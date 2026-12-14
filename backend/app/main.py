@@ -16,11 +16,11 @@ from app.content.study_notes_2027 import (
     BOTANY_CHAPTERS,
     HOVERCRAFT_CHAPTERS,
     HOVERCRAFT_PATH_CHAPTERS,
-    METEOROLOGY_SEVERE_WEATHER,
     RULES_URL,
     THERMODYNAMICS_CHAPTERS,
 )
 from app.content.sync import sync_chapter, sync_resource
+from app.content.meteorology.seed import seed_meteorology_learning_content
 from app.content.solar_system.seed import seed_solar_system_learning_content
 from app.db import SessionLocal, engine
 from app.routers import assessment, attempts, auth as auth_router, explain, ingestion, lessons, students, topic_chat, topics, tutor
@@ -754,163 +754,6 @@ def seed_hovercraft_content() -> None:
 
 
 @app.on_event("startup")
-def seed_meteorology_deep_dive() -> None:
-    """Deep-dive setup for Meteorology (Division B only -- no Division C
-    equivalent): a grounding resource and 3 foundational chapters
-    (atmosphere, pressure and wind, water vapor) from the scioly.org wiki
-    page (coach-supplied PDF), plus the 2027 Severe Weather & Storms
-    chapter written from the 2027 Rules Manual topic list
-    (content/study_notes_2027.py). It replaces the older wiki-based
-    "Severe Storms" checklist chapter in place. Synced on every startup
-    (content/sync.py).
-    """
-    db = SessionLocal()
-    try:
-        topic = (
-            db.query(models.Topic)
-            .filter(models.Topic.name == "Meteorology", models.Topic.parent_topic_id.is_(None))
-            .first()
-        )
-        if topic is None:
-            return
-
-        # Rules (description + overview_*) come from content/official_rules.py.
-
-        sync_resource(
-            db,
-            topic.id,
-            "scioly.org wiki: Meteorology (event page)",
-            "https://scioly.org/wiki/Meteorology",
-            (
-                "EVENT INFO: Division B only (no Division C equivalent), 2 participants, "
-                "~50 minutes. Allowed resources (2027 rules): one three-ring binder of any size "
-                "(contents on the rings; nothing removed during stations) that should include a "
-                "U.S. map with state names, two Class II calculators, writing utensils. First "
-                "run 2003; the EVENT doesn't rotate in/out, but its "
-                "focus TOPIC rotates yearly among Everyday Weather, Severe Storms, and "
-                "Climate.\n\n"
-                "TOPIC ROTATION (from the wiki's table): 2010 Everyday Weather / 2011 "
-                "Severe Storms / 2012 Climate. 2013/2014/2015 same pattern. 2016/2017/2018 "
-                "same pattern. 2019/2020-21/2022 same pattern. 2023/2024/2025 same "
-                "pattern. 2026 Everyday Weather / 2027 Severe Storms / (Climate next).\n\n"
-                "TEST FORMAT: usually a written test or a slideshow-based test; "
-                "occasionally rotating stations. Question types: multiple choice, true/"
-                "false, matching, diagram labeling, short answer, free response. Tip from "
-                "the wiki: split the binder-lookup work between partners to save time; "
-                "there's typically no penalty for wrong answers, so attempt every "
-                "question.\n\n"
-                "BASIC METEOROLOGICAL INFORMATION (applies across all 3 rotating topics):\n"
-                "- Atmosphere: mostly nitrogen and oxygen gas; key variables are "
-                "temperature, pressure, and humidity. Layers bottom to top: Troposphere "
-                "(where most weather occurs), Stratosphere, Mesosphere, Thermosphere, "
-                "Exosphere.\n"
-                "- Pressure: the weight of the atmosphere over an area; greatest at the "
-                "surface, decreases exponentially with altitude. Low-pressure areas are "
-                "cyclones; high-pressure areas are anticyclones.\n"
-                "- Wind: driven by pressure differences (pressure gradient force), flowing "
-                "from high to low pressure. The Coriolis effect (from Earth's rotation) "
-                "deflects wind right in the Northern Hemisphere, left in the Southern "
-                "Hemisphere. Surface friction can reduce wind speed.\n"
-                "- Water vapor & clouds: water vapor enters the atmosphere via evaporation, "
-                "then condenses (to liquid droplets) or deposits (to ice crystals) to form "
-                "clouds; large enough droplets/crystals fall as precipitation. Air is "
-                "'saturated' when it holds the maximum water vapor possible at its "
-                "temperature (warmer air holds more). Rising air expands and cools; the "
-                "temperature at which it becomes saturated is the dew point.\n"
-                "- Instruments: historically thermometers, barometers (pressure), and rain "
-                "gauges; modern methods include satellites, radar, and weather balloons/"
-                "radiosondes, with data plotted on maps and specialized charts.\n\n"
-                "2027 TOPIC: Severe Weather & Storms -- the full 2027 topic list, with scales, "
-                "thresholds, and radar features, is in the 'Meteorology: 2027 Topic -- Severe "
-                "Weather & Storms' chapter."
-            ),
-        )
-
-        chapters = [
-            (
-                "Meteorology: Atmosphere Basics",
-                "Atmosphere composition and layers -- foundational content that applies no matter "
-                "which topic is in rotation.",
-                (
-                    "ATMOSPHERE COMPOSITION: almost all atmospheric gas is nitrogen and oxygen. "
-                    "Key variables to track are temperature, pressure, and humidity (water vapor "
-                    "content).\n\n"
-                    "LAYERS OF THE ATMOSPHERE (bottom to top): Troposphere -- where most weather "
-                    "patterns occur. Stratosphere. Mesosphere. Thermosphere. Exosphere -- the "
-                    "outermost layer."
-                ),
-            ),
-            (
-                "Meteorology: Pressure & Wind",
-                "Cyclones and anticyclones, pressure gradient force, and the Coriolis effect -- "
-                "foundational content that applies no matter which topic is in rotation.",
-                (
-                    "PRESSURE: think of atmospheric pressure as the weight of the atmosphere over "
-                    "an area. It's greatest at the surface and decreases exponentially with "
-                    "altitude; it also varies horizontally over time. Low-pressure areas are called "
-                    "cyclones; high-pressure areas are called anticyclones.\n\n"
-                    "WIND: driven by horizontal pressure differences, which create a pressure "
-                    "gradient force that pushes wind from high pressure toward low pressure. Wind "
-                    "in motion is deflected -- to the right in the Northern Hemisphere, to the left "
-                    "in the Southern Hemisphere -- due to Earth's rotation; this is the Coriolis "
-                    "effect. Friction, especially near the surface, can also reduce wind speed."
-                ),
-            ),
-            (
-                "Meteorology: Water Vapor, Clouds & Instruments",
-                "The evaporation-condensation-precipitation cycle, saturation and dew point, and "
-                "the instruments used to measure weather -- foundational content that applies no "
-                "matter which topic is in rotation.",
-                (
-                    "WATER VAPOR & CLOUDS: water vapor (the gaseous state of water) typically "
-                    "enters the atmosphere through evaporation of surface liquid water. In the "
-                    "atmosphere it can condense into liquid cloud droplets or deposit directly into "
-                    "solid ice crystals; these can grow (including by joining with other droplets/"
-                    "crystals) and eventually fall as precipitation once large enough. Water vapor "
-                    "makes up roughly 0% to 4-5% of air and is a 'variable gas' -- warmer air can "
-                    "hold more of it. Air is 'saturated' when it holds the maximum water vapor "
-                    "possible at its temperature; any more forms liquid droplets or ice crystals.\n\n"
-                    "DEW POINT: rising air expands (matching the surrounding air's decreasing "
-                    "pressure) and cools as a result. The temperature at which the air's actual "
-                    "water vapor content equals the maximum it can hold is the dew point -- further "
-                    "rising/cooling past that point forms cloud droplets or ice crystals.\n\n"
-                    "INSTRUMENTS: historically, thermometers, barometers (measure atmospheric "
-                    "pressure), and rain gauges. Modern methods include satellites, radar, and "
-                    "weather balloons/radiosondes, with the resulting data plotted on maps and "
-                    "specialized charts."
-                ),
-            ),
-        ]
-
-        for chapter_name, chapter_description, chapter_text in chapters:
-            sync_chapter(
-                db,
-                topic,
-                chapter_name,
-                chapter_description,
-                "scioly.org wiki: Meteorology (excerpt for this chapter)",
-                "https://scioly.org/wiki/Meteorology",
-                chapter_text,
-            )
-        name, description, resource_title, text_ = METEOROLOGY_SEVERE_WEATHER
-        sync_chapter(
-            db,
-            topic,
-            name,
-            description,
-            resource_title,
-            RULES_URL,
-            text_,
-            old_names=("Meteorology: 2027 Topic -- Severe Storms",),
-            old_resource_titles=("scioly.org wiki: Meteorology (excerpt for this chapter)",),
-        )
-
-        db.commit()
-    finally:
-        db.close()
-
-
-@app.on_event("startup")
 def seed_botany_deep_dive() -> None:
     """One-time content correction + deep-dive setup for Botany (Division B
     focus, per the coach's standing instruction), from the actual
@@ -1238,10 +1081,19 @@ def seed_solar_system_learning_chapters() -> None:
 
 
 @app.on_event("startup")
+def seed_meteorology_learning_chapters() -> None:
+    """Meteorology's structured study plan (lesson chapters with flashcards
+    and infographics) -- deterministic content, no LLM calls. It replaces the
+    older wiki-excerpt and learning-path chapters; see app/content/meteorology
+    and content/lesson_seed.py (the first startup wipes the old chapters)."""
+    seed_meteorology_learning_content()
+
+
+@app.on_event("startup")
 def seed_event_learning_paths() -> None:
     """Each event's ordered learning path (content/learning_paths): one
     chapter per topic, numbered "<Event> N of M", each building on the ones
-    before it. Solar System is not in EVENT_PATHS and is never touched here;
+    before it. Solar System and Meteorology are not in EVENT_PATHS and are never touched here;
     Hovercraft's path is seeded by seed_hovercraft_content. Synced on every
     startup (content/sync.py)."""
     db = SessionLocal()

@@ -189,66 +189,6 @@ HOVERCRAFT_CHAPTERS = [
     ),
 ]
 
-METEOROLOGY_SEVERE_WEATHER = (
-    "Meteorology: 2027 Topic -- Severe Weather & Storms",
-    "The 2027 topic list from the rules, with the scales, thresholds, and radar features to "
-    "know -- the core of this year's test.",
-    "Study notes: Meteorology 2027 topic list (2027 Rules Manual)",
-    "2027 TOPIC: Severe Weather & Storms. At least HALF the questions use maps, graphs, images, "
-    "photos, charts, or tables -- practice reading data, not just memorizing.\n\n"
-    "OBSERVATION TOOLS: surface stations (ASOS, mesonets), radiosondes (weather balloons), buoys, "
-    "aircraft, satellites (visible, infrared, water vapor), and Doppler radar. RADAR PRODUCTS: "
-    "reflectivity (how much precipitation -- base and composite), velocity (motion toward/away "
-    "from the radar), correlation coefficient (a drop shows non-rain targets like tornado "
-    "debris), storm-relative motion, wind profiles.\n\n"
-    "DATA & FORECAST TOOLS: surface maps and station models, decoding METARs, hodographs (wind "
-    "shear at different heights), computer models, and Stuve diagrams (clouds, wind shear, "
-    "stability). STATE/NATIONAL ONLY: Skew-T diagrams, Lifting Condensation Level (LCL -- the "
-    "height where rising air becomes saturated and clouds form), and CAPE (Convective Available "
-    "Potential Energy -- fuel for updrafts; bigger CAPE, stronger storms).\n\n"
-    "INGREDIENTS FOR SEVERE WEATHER: moisture, instability, lift (fronts, drylines, mountains), "
-    "and wind shear. Also: jet streams, air masses, atmospheric rivers, how oceans and big lakes "
-    "feed storms (fetch, heat content), and how terrain strengthens or weakens them.\n\n"
-    "SEVERE THUNDERSTORMS: the U.S. National Weather Service calls a thunderstorm severe if it "
-    "has hail 1 inch or larger, winds of 58 mph or more, or a tornado. Types: single-cell, "
-    "multicell, supercell (rotating updraft called a mesocyclone), and mesoscale convective "
-    "complexes (MCCs). LIGHTNING: charge separates inside the cloud as ice and graupel collide; "
-    "types include cloud-to-ground, intracloud, and cloud-to-cloud.\n\n"
-    "PRECIPITATION: formation by collision-coalescence (warm clouds) and the Bergeron process "
-    "(ice crystals grow at the expense of droplets), plus riming and aggregation. Snow, sleet, "
-    "freezing rain, and freezing drizzle depend on the temperature layers the precipitation "
-    "falls through. Heavy rain causes flash, river, and urban flooding, debris flows, and "
-    "mudslides. STATE/NATIONAL ONLY: intensity-duration-frequency (IDF) curves and return "
-    "periods.\n\n"
-    "WINDS: straight-line winds, downdrafts, downbursts (microburst: under 4 km across; "
-    "macroburst: larger), gust fronts, squall lines, derechos (long-lived, widespread wind "
-    "storms), and downslope winds. On radar, a BOW ECHO signals damaging straight-line winds.\n\n"
-    "TORNADOES & WATERSPOUTS: rated by damage on the Enhanced Fujita (EF) scale, used since "
-    "February 1, 2007 (the older Fujita F scale before that). EF0 65-85 mph, EF1 86-110, EF2 "
-    "111-135, EF3 136-165, EF4 166-200, EF5 over 200. Radar signs: hook echo (reflectivity), a "
-    "tight velocity couplet / tornadic vortex signature (TVS), and a debris ball (with a "
-    "correlation-coefficient drop).\n\n"
-    "HURRICANES (typhoons, cyclones): life cycle -- Invest, Tropical Depression, Tropical Storm "
-    "(39-73 mph), Hurricane (74+ mph), Major Hurricane (Category 3+). Saffir-Simpson scale: Cat 1 "
-    "74-95 mph, Cat 2 96-110, Cat 3 111-129, Cat 4 130-156, Cat 5 157+. Structure: eye, eyewall, "
-    "spiral rain bands. Storm surge is the ocean pushed ashore by wind and low pressure, often "
-    "the deadliest hazard. Wind shear, land, cool water, and El Nino/La Nina (ENSO) affect "
-    "tracks and strength.\n\n"
-    "WINTER STORMS, DROUGHT & HEAT: blizzards, nor'easters, lake-effect snow, ice storms; "
-    "droughts and heat waves (definitions, causes, effects).\n\n"
-    "SAFETY: a WATCH means conditions are right for the hazard -- be prepared; a WARNING means "
-    "it is happening or about to -- act now. Know safe actions for tornadoes, hurricanes, flash "
-    "floods (\"turn around, don't drown\"), storm surge, and lightning.\n\n"
-    "HISTORIC CASES (you interpret data, no memorizing): hurricanes Galveston (1900), Andrew "
-    "(1992), Katrina (2005), Sandy (2012), Ida (2021), Ian (2022), Hilary (2023), Helene (2024), "
-    "Erin (2025), Melissa (2025); the Blizzard of March 1888; the 1930s Dust Bowl; the Xenia, "
-    "Ohio tornado (1974) and the April 2011 tornado outbreaks; the Great Flood of 1993; the "
-    "Storm of the Century (March 1993).\n\n"
-    "BINDER TIP: you're allowed one three-ring binder and are expected to include a U.S. map "
-    "with state names. Add the EF and Saffir-Simpson tables, radar example images, and a "
-    "station-model decoder.",
-)
-
 BOTANY_CHAPTERS = [
     (
         "Botany: Plant Diseases & Nutrient Deficiencies",

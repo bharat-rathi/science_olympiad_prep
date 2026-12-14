@@ -53,7 +53,8 @@ def _passages(topic: models.Topic) -> list[dict]:
     lesson = topic.lesson_json or {}
     if lesson.get("kind") != "lesson":
         return []
-    chapter = topic.name.removeprefix("Solar System: ")
+    # "<Event>: <chapter>" -> "<chapter>"
+    chapter = topic.name.partition(": ")[2] or topic.name
     out: list[dict] = []
 
     def add(kind: str, title: str, text: str, alias: str = "") -> None:

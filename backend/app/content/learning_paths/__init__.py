@@ -3,8 +3,9 @@ building on the ones before it (the structure oly-spark.app uses for its
 event pages). The lesson text is our own, written against the 2027 rules in
 content/official_rules.py.
 
-Solar System is deliberately absent -- its chapters live in
-content/solar_system and are not touched by these paths. Hovercraft's path
+Solar System and Meteorology are deliberately absent -- their chapters live
+in content/solar_system and content/meteorology (full study plans) and are not
+touched by these paths. Hovercraft's path
 is in content/study_notes_2027.py (HOVERCRAFT_PATH_CHAPTERS).
 """
 
@@ -19,7 +20,6 @@ EVENT_PATHS: dict[str, list[tuple[str, str, str]]] = {
     "Water Quality": life.WATER_QUALITY,
     # Earth & Space Science
     "Dynamic Planet": earth.DYNAMIC_PLANET,
-    "Meteorology": earth.METEOROLOGY,
     "Remote Sensing": earth.REMOTE_SENSING,
     "Rocks and Minerals": earth.ROCKS_AND_MINERALS,
     # Physical Science & Chemistry
@@ -39,4 +39,4 @@ EVENT_PATHS: dict[str, list[tuple[str, str, str]]] = {
     "Write It Do It": inquiry.WRITE_IT_DO_IT,
 }
 
-assert "Solar System" not in EVENT_PATHS
+assert "Solar System" not in EVENT_PATHS and "Meteorology" not in EVENT_PATHS
