@@ -518,7 +518,7 @@ UNIT6 = [
             ("Dixie Alley", "The Southeast tornado region, with fast, rain-wrapped, nighttime tornadoes."),
             ("Training", "Storms moving repeatedly over the same area."),
             ("Shelterbelt", "A line of trees planted to slow wind over farmland."),
-            ("Bomb cyclone", "A low whose pressure falls at least 24 hPa in 24 hours."),
+            ("Bomb cyclone", "A low whose pressure falls about 24 hPa or more in 24 hours (at 60 N; scaled by latitude elsewhere)."),
         ],
         "key_facts": [
             "1888: nor'easter, 40-50 in of snow, 400+ deaths; wires went underground.",
