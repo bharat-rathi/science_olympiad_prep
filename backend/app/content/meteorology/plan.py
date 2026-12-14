@@ -14,6 +14,7 @@ from app.content.meteorology.lessons_unit2 import UNIT2
 from app.content.meteorology.lessons_unit3 import UNIT3
 from app.content.meteorology.lessons_unit4 import UNIT4
 from app.content.meteorology.lessons_unit5 import UNIT5
+from app.content.meteorology.lessons_unit6 import UNIT6
 
 UNITS = [
     {
@@ -48,7 +49,7 @@ UNITS = [
     },
 ]
 
-CHAPTERS = UNIT1 + UNIT2 + UNIT3 + UNIT4 + UNIT5
+CHAPTERS = UNIT1 + UNIT2 + UNIT3 + UNIT4 + UNIT5 + UNIT6
 
 INTRO = (
     "Welcome to Meteorology! The 2027 topic is Severe Weather & Storms, and at least half of every test is built on "
