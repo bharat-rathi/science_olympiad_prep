@@ -54,7 +54,7 @@ CHAPTERS = UNIT1 + UNIT2 + UNIT3 + UNIT4 + UNIT5 + UNIT6
 INTRO = (
     "Welcome to Meteorology! The 2027 topic is Severe Weather & Storms, and at least half of every test is built on "
     "reading maps, radar, satellite images, soundings and tables. This study plan has "
-    f"{len(CHAPTERS)} chapters so far, in units that build on each other: start at Chapter 1 and work forward."
+    f"{len(CHAPTERS)} chapters in 6 units that build on each other: start at Chapter 1 and work forward."
 )
 
 HOW_TO_STUDY = [
