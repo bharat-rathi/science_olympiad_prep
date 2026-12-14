@@ -505,8 +505,8 @@ UNIT3 = [
                 "heading": "Atmospheric rivers",
                 "body": (
                     "An ATMOSPHERIC RIVER (AR) is a long, narrow corridor of strong water-vapor transport in the lower "
-                    "troposphere, about 400 to 600 km wide and typically 2,000 km or more long. ARs carry about 90 percent of the vapor "
-                    "moving poleward in the middle latitudes, usually along the warm side of a cyclone's cold front, mostly "
+                    "troposphere, about 400 to 600 km wide and typically 2,000 km or more long. ARs carry over 90 percent of the vapor "
+                    "moving poleward in the middle latitudes (Zhu and Newell, 1998; the exact share depends on how ARs are detected), usually along the warm side of a cyclone's cold front, mostly "
                     "in the lowest 1 to 3 km. An average AR carries about as much water vapor as the Mississippi River at its "
                     "mouth; strong ARs carry roughly 7.5 to 15 times as much.\n\n"
                     "The PINEAPPLE EXPRESS draws tropical moisture from near Hawaii to the U.S. West Coast. When an AR hits "
